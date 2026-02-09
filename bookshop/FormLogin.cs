@@ -17,7 +17,7 @@ namespace bookshop
         {
             if (String.IsNullOrWhiteSpace(txtLogin.Text) || String.IsNullOrWhiteSpace(txtPassword.Text))
             {
-                MessageBox.Show("¬ведите логин или пароль", "ќшибка",
+                MessageBox.Show("¬ведите логин или пароль ", "ќшибка",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
